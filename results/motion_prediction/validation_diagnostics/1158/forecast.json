@@ -1,0 +1,42 @@
+{
+  "pose_export": "D:\\学习资料\\大3上\\机器学习与数据挖掘\\实验\\大作业\\results\\motion_prediction\\validation_diagnostics\\1158\\pose",
+  "checkpoint": "D:\\学习资料\\大3上\\机器学习与数据挖掘\\实验\\大作业\\results\\motion_prediction\\forecast_gru_seed42\\best.pt",
+  "source_video": "D:\\学习资料\\大3上\\机器学习与数据挖掘\\实验\\大作业\\results\\motion_prediction\\validation_diagnostics\\1158\\rgb.mp4",
+  "history_frames": 10,
+  "future_frames": 10,
+  "stride": 10,
+  "eligible_windows": 5,
+  "first_history_start": 0,
+  "first_history_end": 9,
+  "first_future_frames": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "comparison_kind": "Penn Action manual annotations",
+  "comparison_mpjpe_px": 7.334690139024294,
+  "coco_common12_to_penn_indices": [
+    1,
+    0,
+    3,
+    2,
+    5,
+    4,
+    7,
+    6,
+    9,
+    8,
+    11,
+    10
+  ],
+  "input_detector_mpjpe_px": 4.79729700088501,
+  "comparison_valid_joint_targets": 593,
+  "note": "Predictions use only past detector poses. Comparison targets are never used for model input or window selection. Penn image sequence playback FPS does not establish original temporal rate."
+}

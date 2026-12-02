@@ -1,0 +1,479 @@
+{
+  "selection": "Purposively selected validation clips across six actions; not a representative sample.",
+  "results": [
+    {
+      "id": "1763",
+      "action": "squat",
+      "status": "complete",
+      "frames": 60,
+      "observed_frames": 60,
+      "track_ids": [
+        0
+      ],
+      "mean_valid_joints_per_frame": 10.7,
+      "detector_mpjpe_px": 10.532527923583984,
+      "detector_valid_joint_pairs": 642,
+      "unaligned_detector_mpjpe_px": 41.50330352783203,
+      "unaligned_detector_valid_joint_pairs": 642,
+      "detector_hip_bias_xy_px": [
+        -0.9527314305305481,
+        -1.6196880340576172
+      ],
+      "per_joint": {
+        "left_shoulder": {
+          "mpjpe_px": 10.607921600341797,
+          "count": 60
+        },
+        "right_shoulder": {
+          "mpjpe_px": 10.855777740478516,
+          "count": 60
+        },
+        "left_elbow": {
+          "mpjpe_px": 10.693814277648926,
+          "count": 56
+        },
+        "right_elbow": {
+          "mpjpe_px": 2.284450054168701,
+          "count": 60
+        },
+        "left_wrist": {
+          "mpjpe_px": 25.04547691345215,
+          "count": 59
+        },
+        "right_wrist": {
+          "mpjpe_px": 10.263336181640625,
+          "count": 60
+        },
+        "left_hip": {
+          "mpjpe_px": 10.5296049118042,
+          "count": 48
+        },
+        "right_hip": {
+          "mpjpe_px": 9.821145057678223,
+          "count": 48
+        },
+        "left_knee": {
+          "mpjpe_px": 11.770931243896484,
+          "count": 52
+        },
+        "right_knee": {
+          "mpjpe_px": 5.801149368286133,
+          "count": 48
+        },
+        "left_ankle": {
+          "mpjpe_px": 9.902511596679688,
+          "count": 48
+        },
+        "right_ankle": {
+          "mpjpe_px": 7.022249221801758,
+          "count": 43
+        }
+      },
+      "worst_detector_frame": 41,
+      "worst_detector_frame_mpjpe_px": 24.318071365356445,
+      "forecast_windows": 4,
+      "gru_all_mpjpe_px": 13.43392562866211,
+      "forecast_valid_joint_targets": 480,
+      "paired_joint_targets": 470,
+      "noisy_gru_paired_mpjpe_px": 13.270890235900879,
+      "last_detected_pose_paired_mpjpe_px": 18.090362548828125,
+      "oracle_gt_input_paired_mpjpe_px": 9.278091430664062,
+      "oracle_usable_windows": 4
+    },
+    {
+      "id": "1010",
+      "action": "jump_rope",
+      "status": "complete",
+      "frames": 60,
+      "observed_frames": 60,
+      "track_ids": [
+        0
+      ],
+      "mean_valid_joints_per_frame": 11.35,
+      "detector_mpjpe_px": 13.087173461914062,
+      "detector_valid_joint_pairs": 681,
+      "unaligned_detector_mpjpe_px": 65.67695617675781,
+      "unaligned_detector_valid_joint_pairs": 681,
+      "detector_hip_bias_xy_px": [
+        1.9258896112442017,
+        -19.073911666870117
+      ],
+      "per_joint": {
+        "left_shoulder": {
+          "mpjpe_px": 7.8003435134887695,
+          "count": 60
+        },
+        "right_shoulder": {
+          "mpjpe_px": 6.4524407386779785,
+          "count": 60
+        },
+        "left_elbow": {
+          "mpjpe_px": 6.684425354003906,
+          "count": 60
+        },
+        "right_elbow": {
+          "mpjpe_px": 6.743709087371826,
+          "count": 60
+        },
+        "left_wrist": {
+          "mpjpe_px": 12.372760772705078,
+          "count": 60
+        },
+        "right_wrist": {
+          "mpjpe_px": 16.42851448059082,
+          "count": 60
+        },
+        "left_hip": {
+          "mpjpe_px": 20.007232666015625,
+          "count": 60
+        },
+        "right_hip": {
+          "mpjpe_px": 18.971105575561523,
+          "count": 60
+        },
+        "left_knee": {
+          "mpjpe_px": 10.979239463806152,
+          "count": 60
+        },
+        "right_knee": {
+          "mpjpe_px": 10.816532135009766,
+          "count": 60
+        },
+        "left_ankle": {
+          "mpjpe_px": 24.92320442199707,
+          "count": 43
+        },
+        "right_ankle": {
+          "mpjpe_px": 21.191848754882812,
+          "count": 38
+        }
+      },
+      "worst_detector_frame": 52,
+      "worst_detector_frame_mpjpe_px": 25.473703384399414,
+      "forecast_windows": 5,
+      "gru_all_mpjpe_px": 20.73496437072754,
+      "forecast_valid_joint_targets": 600,
+      "paired_joint_targets": 580,
+      "noisy_gru_paired_mpjpe_px": 20.486669540405273,
+      "last_detected_pose_paired_mpjpe_px": 18.44794464111328,
+      "oracle_gt_input_paired_mpjpe_px": 15.142776489257812,
+      "oracle_usable_windows": 5
+    },
+    {
+      "id": "0065",
+      "action": "baseball_pitch",
+      "status": "complete",
+      "frames": 60,
+      "observed_frames": 60,
+      "track_ids": [
+        0
+      ],
+      "mean_valid_joints_per_frame": 11.983333333333333,
+      "detector_mpjpe_px": 6.980000972747803,
+      "detector_valid_joint_pairs": 719,
+      "unaligned_detector_mpjpe_px": 25.869964599609375,
+      "unaligned_detector_valid_joint_pairs": 719,
+      "detector_hip_bias_xy_px": [
+        -1.0392853021621704,
+        4.081998348236084
+      ],
+      "per_joint": {
+        "left_shoulder": {
+          "mpjpe_px": 5.34486198425293,
+          "count": 60
+        },
+        "right_shoulder": {
+          "mpjpe_px": 3.544764995574951,
+          "count": 60
+        },
+        "left_elbow": {
+          "mpjpe_px": 8.321112632751465,
+          "count": 59
+        },
+        "right_elbow": {
+          "mpjpe_px": 3.4581260681152344,
+          "count": 60
+        },
+        "left_wrist": {
+          "mpjpe_px": 5.877954006195068,
+          "count": 60
+        },
+        "right_wrist": {
+          "mpjpe_px": 4.950631618499756,
+          "count": 60
+        },
+        "left_hip": {
+          "mpjpe_px": 10.477702140808105,
+          "count": 60
+        },
+        "right_hip": {
+          "mpjpe_px": 11.097566604614258,
+          "count": 60
+        },
+        "left_knee": {
+          "mpjpe_px": 5.640444755554199,
+          "count": 60
+        },
+        "right_knee": {
+          "mpjpe_px": 6.578308582305908,
+          "count": 60
+        },
+        "left_ankle": {
+          "mpjpe_px": 9.781371116638184,
+          "count": 60
+        },
+        "right_ankle": {
+          "mpjpe_px": 8.709514617919922,
+          "count": 60
+        }
+      },
+      "worst_detector_frame": 38,
+      "worst_detector_frame_mpjpe_px": 24.800270080566406,
+      "forecast_windows": 5,
+      "gru_all_mpjpe_px": 13.312564849853516,
+      "forecast_valid_joint_targets": 600,
+      "paired_joint_targets": 600,
+      "noisy_gru_paired_mpjpe_px": 13.312564849853516,
+      "last_detected_pose_paired_mpjpe_px": 15.180551528930664,
+      "oracle_gt_input_paired_mpjpe_px": 10.080391883850098,
+      "oracle_usable_windows": 5
+    },
+    {
+      "id": "0708",
+      "action": "clean_and_jerk",
+      "status": "complete",
+      "frames": 60,
+      "observed_frames": 60,
+      "track_ids": [
+        0
+      ],
+      "mean_valid_joints_per_frame": 12.0,
+      "detector_mpjpe_px": 5.033102989196777,
+      "detector_valid_joint_pairs": 662,
+      "unaligned_detector_mpjpe_px": 56.964637756347656,
+      "unaligned_detector_valid_joint_pairs": 662,
+      "detector_hip_bias_xy_px": [
+        2.0244576930999756,
+        -1.3597971200942993
+      ],
+      "per_joint": {
+        "left_shoulder": {
+          "mpjpe_px": 4.89792013168335,
+          "count": 60
+        },
+        "right_shoulder": {
+          "mpjpe_px": 3.6938438415527344,
+          "count": 57
+        },
+        "left_elbow": {
+          "mpjpe_px": 4.683093070983887,
+          "count": 60
+        },
+        "right_elbow": {
+          "mpjpe_px": 5.001237869262695,
+          "count": 60
+        },
+        "left_wrist": {
+          "mpjpe_px": 4.5569658279418945,
+          "count": 60
+        },
+        "right_wrist": {
+          "mpjpe_px": 6.7817888259887695,
+          "count": 60
+        },
+        "left_hip": {
+          "mpjpe_px": 6.988641262054443,
+          "count": 20
+        },
+        "right_hip": {
+          "mpjpe_px": 10.710107803344727,
+          "count": 45
+        },
+        "left_knee": {
+          "mpjpe_px": 3.6964311599731445,
+          "count": 60
+        },
+        "right_knee": {
+          "mpjpe_px": 5.659124374389648,
+          "count": 60
+        },
+        "left_ankle": {
+          "mpjpe_px": 2.5250048637390137,
+          "count": 60
+        },
+        "right_ankle": {
+          "mpjpe_px": 3.859053611755371,
+          "count": 60
+        }
+      },
+      "worst_detector_frame": 36,
+      "worst_detector_frame_mpjpe_px": 7.816028118133545,
+      "forecast_windows": 5,
+      "gru_all_mpjpe_px": 11.073931694030762,
+      "forecast_valid_joint_targets": 552,
+      "paired_joint_targets": 112,
+      "noisy_gru_paired_mpjpe_px": 13.976394653320312,
+      "last_detected_pose_paired_mpjpe_px": 16.99081802368164,
+      "oracle_gt_input_paired_mpjpe_px": 13.032906532287598,
+      "oracle_usable_windows": 1
+    },
+    {
+      "id": "2218",
+      "action": "tennis_serve",
+      "status": "complete",
+      "frames": 60,
+      "observed_frames": 60,
+      "track_ids": [
+        0
+      ],
+      "mean_valid_joints_per_frame": 11.983333333333333,
+      "detector_mpjpe_px": 2.819216012954712,
+      "detector_valid_joint_pairs": 702,
+      "unaligned_detector_mpjpe_px": 30.588289260864258,
+      "unaligned_detector_valid_joint_pairs": 701,
+      "detector_hip_bias_xy_px": [
+        0.8944216370582581,
+        0.09943059086799622
+      ],
+      "per_joint": {
+        "left_shoulder": {
+          "mpjpe_px": 2.6443214416503906,
+          "count": 60
+        },
+        "right_shoulder": {
+          "mpjpe_px": 1.9760478734970093,
+          "count": 60
+        },
+        "left_elbow": {
+          "mpjpe_px": 3.5883591175079346,
+          "count": 60
+        },
+        "right_elbow": {
+          "mpjpe_px": 3.008943796157837,
+          "count": 51
+        },
+        "left_wrist": {
+          "mpjpe_px": 3.6585094928741455,
+          "count": 60
+        },
+        "right_wrist": {
+          "mpjpe_px": 3.580374002456665,
+          "count": 51
+        },
+        "left_hip": {
+          "mpjpe_px": 4.096066951751709,
+          "count": 60
+        },
+        "right_hip": {
+          "mpjpe_px": 3.1985418796539307,
+          "count": 60
+        },
+        "left_knee": {
+          "mpjpe_px": 1.7553081512451172,
+          "count": 60
+        },
+        "right_knee": {
+          "mpjpe_px": 1.915226697921753,
+          "count": 60
+        },
+        "left_ankle": {
+          "mpjpe_px": 1.7269047498703003,
+          "count": 60
+        },
+        "right_ankle": {
+          "mpjpe_px": 2.824620246887207,
+          "count": 60
+        }
+      },
+      "worst_detector_frame": 35,
+      "worst_detector_frame_mpjpe_px": 7.19426155090332,
+      "forecast_windows": 5,
+      "gru_all_mpjpe_px": 7.025543212890625,
+      "forecast_valid_joint_targets": 582,
+      "paired_joint_targets": 582,
+      "noisy_gru_paired_mpjpe_px": 7.025543212890625,
+      "last_detected_pose_paired_mpjpe_px": 5.16160774230957,
+      "oracle_gt_input_paired_mpjpe_px": 6.12819242477417,
+      "oracle_usable_windows": 5
+    },
+    {
+      "id": "1158",
+      "action": "pullup",
+      "status": "complete",
+      "frames": 60,
+      "observed_frames": 60,
+      "track_ids": [
+        0
+      ],
+      "mean_valid_joints_per_frame": 11.966666666666667,
+      "detector_mpjpe_px": 4.79729700088501,
+      "detector_valid_joint_pairs": 691,
+      "unaligned_detector_mpjpe_px": 48.03331756591797,
+      "unaligned_detector_valid_joint_pairs": 691,
+      "detector_hip_bias_xy_px": [
+        1.443010926246643,
+        2.14465069770813
+      ],
+      "per_joint": {
+        "left_shoulder": {
+          "mpjpe_px": 6.935354232788086,
+          "count": 60
+        },
+        "right_shoulder": {
+          "mpjpe_px": 5.706672191619873,
+          "count": 60
+        },
+        "left_elbow": {
+          "mpjpe_px": 2.3217647075653076,
+          "count": 60
+        },
+        "right_elbow": {
+          "mpjpe_px": 2.011868476867676,
+          "count": 60
+        },
+        "left_wrist": {
+          "mpjpe_px": 1.9325969219207764,
+          "count": 60
+        },
+        "right_wrist": {
+          "mpjpe_px": 4.180246829986572,
+          "count": 60
+        },
+        "left_hip": {
+          "mpjpe_px": 6.6276702880859375,
+          "count": 60
+        },
+        "right_hip": {
+          "mpjpe_px": 4.764514446258545,
+          "count": 60
+        },
+        "left_knee": {
+          "mpjpe_px": 5.473320960998535,
+          "count": 60
+        },
+        "right_knee": {
+          "mpjpe_px": 3.922029972076416,
+          "count": 58
+        },
+        "left_ankle": {
+          "mpjpe_px": 7.011895656585693,
+          "count": 45
+        },
+        "right_ankle": {
+          "mpjpe_px": 7.80580472946167,
+          "count": 48
+        }
+      },
+      "worst_detector_frame": 45,
+      "worst_detector_frame_mpjpe_px": 29.580638885498047,
+      "forecast_windows": 5,
+      "gru_all_mpjpe_px": 7.334690093994141,
+      "forecast_valid_joint_targets": 593,
+      "paired_joint_targets": 593,
+      "noisy_gru_paired_mpjpe_px": 7.334690093994141,
+      "last_detected_pose_paired_mpjpe_px": 9.147748947143555,
+      "oracle_gt_input_paired_mpjpe_px": 6.2815327644348145,
+      "oracle_usable_windows": 5
+    }
+  ]
+}

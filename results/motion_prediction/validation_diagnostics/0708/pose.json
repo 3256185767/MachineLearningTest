@@ -1,0 +1,73 @@
+{
+  "input_video": "D:\\学习资料\\大3上\\机器学习与数据挖掘\\实验\\大作业\\results\\motion_prediction\\validation_diagnostics\\0708\\rgb.mp4",
+  "source_note": "Pose coordinates require independent accuracy assessment.",
+  "frames_processed": 60,
+  "fps_reported_by_video": 25.0,
+  "timestamp_rule": "frame_index / video FPS",
+  "width": 480,
+  "height": 360,
+  "coordinate_unit": "original video pixels, top-left origin",
+  "joint_order_coco17": [
+    "nose",
+    "left_eye",
+    "right_eye",
+    "left_ear",
+    "right_ear",
+    "left_shoulder",
+    "right_shoulder",
+    "left_elbow",
+    "right_elbow",
+    "left_wrist",
+    "right_wrist",
+    "left_hip",
+    "right_hip",
+    "left_knee",
+    "right_knee",
+    "left_ankle",
+    "right_ankle"
+  ],
+  "joint_order_common12": [
+    "left_shoulder",
+    "right_shoulder",
+    "left_elbow",
+    "right_elbow",
+    "left_wrist",
+    "right_wrist",
+    "left_hip",
+    "right_hip",
+    "left_knee",
+    "right_knee",
+    "left_ankle",
+    "right_ankle"
+  ],
+  "common12_indices_from_coco17": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "thresholds": {
+    "box_score": 0.7,
+    "keypoint_score": 0.5,
+    "overlap_suppression": 0.8,
+    "min_iou": 0.2,
+    "max_keypoint_distance_relative_to_box_diagonal": 0.35,
+    "ambiguity_margin": 0.1
+  },
+  "missing_rule": "On no detection or uncertain association, write NaN coordinates, zero scores, false masks, and track ID -1; next observation gets a new ID.",
+  "events": [
+    {
+      "frame": 0,
+      "reason": "new_track",
+      "track_id": 0
+    }
+  ]
+}

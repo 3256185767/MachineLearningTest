@@ -1,0 +1,5 @@
+{
+  "class_names.json": "ebcfb168898b8fcb2954d0f13fa9713824044b985bf64afee531600e576fd86a",
+  "train_manifest.jsonl": "fc7ff5f8f9c2b244352cf5f909e9788365060f600321d669387c0a5b7fb4f1a7",
+  "val_manifest.jsonl": "bb8770da474547fc1c9bf29db71c10152edd4ff7945a005d08dca3e93face475"
+}

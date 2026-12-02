@@ -1,0 +1,27 @@
+{
+  "unit_tests_passed": 9,
+  "cuda_amp_forward": "passed",
+  "forward_batch_shape": [
+    2,
+    3,
+    224,
+    224
+  ],
+  "output_shape": [
+    2,
+    7
+  ],
+  "checkpoint_weights_only_roundtrip": "passed",
+  "training_started": false,
+  "backward_calls": 0,
+  "pretrained_weights_downloaded": false,
+  "test_set_inference_run": false,
+  "environment": {
+    "python": "3.10.21",
+    "torch": "2.14.0+cu126",
+    "torchvision": "0.29.0+cu126",
+    "cuda_build": "12.6",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  }
+}

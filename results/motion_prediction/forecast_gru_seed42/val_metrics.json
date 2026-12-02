@@ -1,0 +1,14 @@
+{
+  "command": "evaluate",
+  "dataset": "val",
+  "baseline": null,
+  "checkpoint": "results\\motion_prediction\\forecast_gru_seed42\\best.pt",
+  "windows": 3969,
+  "mpjpe_px": 9.677556541826961,
+  "mpjpe_normalized": 0.06259913594343025,
+  "hip_ade_px": 5.481954008128211,
+  "hip_fde_px": 9.354691238066481,
+  "valid_joint_targets": 414731,
+  "valid_hip_frames": 37564,
+  "valid_final_hip_frames": 3624
+}

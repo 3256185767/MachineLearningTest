@@ -1,0 +1,25 @@
+{
+  "model_name": "gru",
+  "training_dataset": "ntu120",
+  "hidden": 128,
+  "future": 10,
+  "window_spec": {
+    "history": 10,
+    "future": 10,
+    "stride": 1,
+    "min_visible": 6
+  },
+  "train_stride": 5,
+  "joint_order": "penn",
+  "min_score": 1.0,
+  "archive_sha256": "fab0503b60bad8ad75490870b4bb520adf4a8e849bcacc75697961782f7be1cf",
+  "split_sha256": "66e15792579f9eba7d9030f44cb2c4c131490b7111e50b7324bf55f1939affc8",
+  "seed": 42,
+  "epochs": 20,
+  "batch_size": 128,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "amp": true,
+  "device": "cuda"
+}

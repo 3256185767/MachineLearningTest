@@ -1,0 +1,64 @@
+{
+  "gui_load": "passed",
+  "cuda_inference": "passed",
+  "png_export": "passed",
+  "camera_hardware_tested": false,
+  "simulated_camera_tests": 3,
+  "result": {
+    "checkpoint": "D:\\学习资料\\大3上\\机器学习与数据挖掘\\实验\\大作业\\results\\willow_resnet18_seed42\\best.pt",
+    "model": "resnet18",
+    "device": "cuda",
+    "bbox_voc": [
+      1,
+      1,
+      252,
+      368
+    ],
+    "threshold": 0.5,
+    "ranking": [
+      {
+        "label": "InteractingWithComputer",
+        "name": "使用电脑",
+        "score": 0.988711953163147
+      },
+      {
+        "label": "RidingBike",
+        "name": "骑行",
+        "score": 0.04360952600836754
+      },
+      {
+        "label": "Photographing",
+        "name": "拍照",
+        "score": 0.042245496064424515
+      },
+      {
+        "label": "PlayingMusic",
+        "name": "演奏乐器",
+        "score": 0.02630527876317501
+      },
+      {
+        "label": "Running",
+        "name": "跑步",
+        "score": 0.023375315591692924
+      },
+      {
+        "label": "Walking",
+        "name": "走路",
+        "score": 0.019946934655308723
+      },
+      {
+        "label": "RidingHorse",
+        "name": "骑马",
+        "score": 0.017712298780679703
+      }
+    ],
+    "selected_labels": [
+      "使用电脑"
+    ],
+    "inference_ms": 253.90879999940807,
+    "input_view": "person",
+    "whole_image_override": false,
+    "note": "独立 sigmoid 得分，不是校准概率；单帧动作分类，不利用视频时序。",
+    "source": "GUI functional check on a training image, not an independent accuracy test"
+  }
+}

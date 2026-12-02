@@ -1,0 +1,14 @@
+{
+  "command": "baseline",
+  "dataset": "val",
+  "baseline": "last_pose",
+  "checkpoint": null,
+  "windows": 3969,
+  "mpjpe_px": 10.786083071462096,
+  "mpjpe_normalized": 0.07201304824196168,
+  "hip_ade_px": 7.4062629206570785,
+  "hip_fde_px": 12.378185811158573,
+  "valid_joint_targets": 414731,
+  "valid_hip_frames": 37564,
+  "valid_final_hip_frames": 3624
+}

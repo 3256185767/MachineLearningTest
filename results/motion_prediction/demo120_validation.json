@@ -1,0 +1,25 @@
+{
+  "frames": 120,
+  "observed": 120,
+  "missing": 0,
+  "track_ids": [
+    0
+  ],
+  "timestamps_monotonic": true,
+  "coordinates_in_bounds": true,
+  "common12_matches_coco17": true,
+  "overlay_frames": 120,
+  "reconstruction_sample_frames": [
+    0,
+    40,
+    80,
+    119
+  ],
+  "reconstruction_mae": [
+    1.914,
+    1.761,
+    1.72,
+    1.688
+  ],
+  "review_sheet": "results\\motion_prediction\\demo120_review.jpg"
+}

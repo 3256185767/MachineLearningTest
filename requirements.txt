@@ -1,0 +1,9 @@
+# Audit, training metrics and figures; use the existing Conda pytorch environment.
+# Keep the installed CUDA builds of torch/torchvision unchanged.
+numpy>=2.2,<3
+Pillow>=12,<13
+matplotlib>=3.10,<4
+scikit-learn>=1.7,<2
+tqdm>=4.67,<5
+opencv-python>=4.10,<5
+scipy>=1.15,<2

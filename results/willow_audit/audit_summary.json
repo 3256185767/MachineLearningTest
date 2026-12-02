@@ -1,0 +1,153 @@
+{
+  "dataset": "Willow Actions",
+  "seed": 42,
+  "counts": {
+    "images": 911,
+    "annotations": 911,
+    "xml_objects": 1791,
+    "xml_persons": 1499,
+    "labelled_persons": 1122
+  },
+  "person_index_rule": "1-based ordinal among person objects only, as in official get_DB_images.m",
+  "samples_with_different_person_and_object_index": 163,
+  "classes": [
+    "InteractingWithComputer",
+    "Photographing",
+    "PlayingMusic",
+    "RidingBike",
+    "RidingHorse",
+    "Running",
+    "Walking"
+  ],
+  "splits": {
+    "train": {
+      "images": 241,
+      "persons": 280,
+      "positive_labels": 280,
+      "per_class": {
+        "InteractingWithComputer": 40,
+        "Photographing": 40,
+        "PlayingMusic": 40,
+        "RidingBike": 40,
+        "RidingHorse": 40,
+        "Running": 40,
+        "Walking": 40
+      },
+      "flags": {
+        "difficult": 0,
+        "truncated": 101,
+        "occluded": 76
+      }
+    },
+    "val": {
+      "images": 186,
+      "persons": 210,
+      "positive_labels": 210,
+      "per_class": {
+        "InteractingWithComputer": 30,
+        "Photographing": 30,
+        "PlayingMusic": 30,
+        "RidingBike": 30,
+        "RidingHorse": 30,
+        "Running": 30,
+        "Walking": 30
+      },
+      "flags": {
+        "difficult": 0,
+        "truncated": 63,
+        "occluded": 52
+      }
+    },
+    "test": {
+      "images": 484,
+      "persons": 632,
+      "positive_labels": 633,
+      "per_class": {
+        "InteractingWithComputer": 39,
+        "Photographing": 77,
+        "PlayingMusic": 118,
+        "RidingBike": 139,
+        "RidingHorse": 57,
+        "Running": 81,
+        "Walking": 122
+      },
+      "flags": {
+        "difficult": 3,
+        "truncated": 215,
+        "occluded": 167
+      }
+    }
+  },
+  "overlaps": {
+    "train__val": {
+      "image_ids": [],
+      "person_ids": []
+    },
+    "train__test": {
+      "image_ids": [],
+      "person_ids": []
+    },
+    "val__test": {
+      "image_ids": [],
+      "person_ids": []
+    }
+  },
+  "duplicate_groups": {
+    "byte_sha256": [],
+    "pixel_sha256": [],
+    "originalfile": [],
+    "flickrid": []
+  },
+  "near_duplicates": {
+    "method": "64-bit dHash, Hamming distance <= 4; candidates only, not proof",
+    "count": 0,
+    "cross_split_count": 0
+  },
+  "multi_label_samples": [
+    {
+      "split": "test",
+      "image_id": "action0934",
+      "person_index": 1,
+      "labels": [
+        "Photographing",
+        "Walking"
+      ]
+    }
+  ],
+  "unlabelled_samples": [],
+  "unused_images": [],
+  "image_modes": {
+    "RGB": 911
+  },
+  "issues": {},
+  "input_manifest_sha256": {
+    "InteractingWithComputer_test.txt": "21e44cb7b81708755b45152be4818c2cfb465d9e474d0f2cdfc88293ec2129e6",
+    "InteractingWithComputer_train.txt": "67df9cd896c601188f82fbbf7428cddb037e18f8d025fc18d5d8a45b1b971ca8",
+    "InteractingWithComputer_trainval.txt": "b9cee1b0d390c600657b52a02d4a790bf6fda210f0118b0e72ec91772fa0a08b",
+    "InteractingWithComputer_val.txt": "b1e358eee9d9de560ce743815b14dce1312d48c71df0cfe47718202a5711f3a9",
+    "Photographing_test.txt": "255782bf71d50eefe00b19f7fdeb544aead9dd98dcaba269641c63681804be23",
+    "Photographing_train.txt": "cf8596a65ec4dddff02fdbc78458084414bf2af5d5df4d4acc4d1f2bb1e90957",
+    "Photographing_trainval.txt": "952e5cee38493e55215904e38a9a930b5f0f25f1293489e54971db2ecf3f464b",
+    "Photographing_val.txt": "d0d7beb30b3b7381b44a7b9c455758a64b3b689b05491a2bf323dad92b97798c",
+    "PlayingMusic_test.txt": "7e2b42c3eac7946cf9e89f65e16214914a317c8573b14af0883d70382769b882",
+    "PlayingMusic_train.txt": "be7f683f2be1cfaf106960e306c37324d3ddb211665c851c06b44f6b49cf1ea7",
+    "PlayingMusic_trainval.txt": "b92403c33ddb663e48bd27a3db851096b8489a1b8cebf2f3062d5393f69665c3",
+    "PlayingMusic_val.txt": "9d214ca68ea615dad99e3a99a65c0cd70dd66a5432b109691802ea1ef3deae19",
+    "RidingBike_test.txt": "b55f3c99125ea36eb99fcdfc4c978a978cc32d7a6d8a72fcdecaa98019aac11c",
+    "RidingBike_train.txt": "3ca18cfa10d74b53e2c139f95551fdbc221246518f5f4449032a615a08186ccb",
+    "RidingBike_trainval.txt": "fb9f7dcf985546f72227123beda6365d0bf843e1a0599a0414e9930d718a2f19",
+    "RidingBike_val.txt": "4a62674cb01578ee22b8ed7404056cbea717dfe3c069d38d3123b12366d2c7f1",
+    "RidingHorse_test.txt": "1ab260eb05dd599d7ad7c8269c6d800d3a50a73695d05cb8089663f5a31ef757",
+    "RidingHorse_train.txt": "3252ae3984bfb6af040ac24dc8506063d2e31ff62eb6f5aa34c766236d023e0c",
+    "RidingHorse_trainval.txt": "8cdf17f97120a60f29b4e019b4b1b121d8e6ecfaf44f09ab1f345b607cd1dc85",
+    "RidingHorse_val.txt": "0687b727b5828e7ef8e027c565af757eadb565887d61cc6eb62da61c1a159733",
+    "Running_test.txt": "bf5d09a02c8e560efda35427626f57626efc2c50ad6894ba3826e0b9f9e6534f",
+    "Running_train.txt": "98fad4431dd902e07b966a241c98604a32ddcd80a219d3928cc93d9691d67669",
+    "Running_trainval.txt": "cded4f30814bdc9524fcedcbf1f4217d49e65260e126365072eb5391de0a9dfe",
+    "Running_val.txt": "08bd7847dd7109c95454eeeb8c3e250dcad708dfbcaa275473d0501c5cc6a8aa",
+    "Walking_test.txt": "d341645c3f0f48ba8d3d9c311db8d3c062f5fe983f3d2b338861417fdd688870",
+    "Walking_train.txt": "5f46ff4e2ac44641b6a99043e434da199e9b3e57b4c8a0b83e5461e9a10353a6",
+    "Walking_trainval.txt": "364d53dfe3b293abbdc56f0097d7bc7963861719018e67ae3490916eecd6cfd8",
+    "Walking_val.txt": "7bd98267204ee1d043e0e44953fc0583583c78b5878259fe0190083e9d8f0aba"
+  }
+}

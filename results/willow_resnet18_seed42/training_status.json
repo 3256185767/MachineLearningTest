@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "best_epoch": 15,
+  "best_val_map": 0.763702538512649,
+  "epochs_completed": 20,
+  "wall_seconds": 104.46264090000113,
+  "peak_cuda_allocated_mib": 570.9560546875,
+  "test_evaluated": false
+}

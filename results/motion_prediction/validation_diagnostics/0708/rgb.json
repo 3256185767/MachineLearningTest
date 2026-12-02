@@ -1,0 +1,10 @@
+{
+  "video_id": "0708",
+  "source": "D:\\\u5b66\u4e60\u8d44\u6599\\\u59273\u4e0a\\\u673a\u5668\u5b66\u4e60\u4e0e\u6570\u636e\u6316\u6398\\\u5b9e\u9a8c\\\u5927\u4f5c\u4e1a\\dataset\\Penn_Action\\Penn_Action\\frames\\0708",
+  "split": "validation",
+  "frames": 60,
+  "playback_fps": 25.0,
+  "fps_note": "Playback FPS was chosen for rendering; Penn Action source FPS is not established.",
+  "width": 480,
+  "height": 360
+}

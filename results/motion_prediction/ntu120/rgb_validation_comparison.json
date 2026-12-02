@@ -1,0 +1,708 @@
+{
+  "checkpoint_sha256": {
+    "penn_gru": "8eb20f1bb64d4f9de07f57070687277a7a3c9946ef74443a7ff57013928f4386",
+    "ntu_gru": "a4320863255a725e3e816fba7162bbc3ea0dddcfd9db2574d24478079145c4a5"
+  },
+  "checkpoints": {
+    "penn_gru": "results/motion_prediction/forecast_gru_seed42/best.pt",
+    "ntu_gru": "results/motion_prediction/ntu120/forecast_gru_seed42/best.pt"
+  },
+  "penn_split_sha256": "e049c2ebf4ce4909061aca7c7f1ffa32f453ae97e630c2970d1897585c08e35a",
+  "ntu_split_sha256": "66e15792579f9eba7d9030f44cb2c4c131490b7111e50b7324bf55f1939affc8",
+  "pose_root": "results/motion_prediction/validation_diagnostics",
+  "manual_root": "dataset/Penn_Action/common12",
+  "normalization": "last historical hip midpoint and maximum valid joint span",
+  "window_spec": {
+    "history": 10,
+    "future": 10,
+    "min_visible": 6
+  },
+  "detector_input": "existing per-video pose.npz with COCO_COMMON_TO_PENN ordering",
+  "dataset": "six previously selected Penn RGB validation diagnostic clips",
+  "mask": "manually visible future target joints also detected in the last input frame",
+  "strides": {
+    "10": {
+      "windows": 29,
+      "paired_target_joints": 3377,
+      "mpjpe_px": {
+        "penn_gru": 12.040100325636956,
+        "ntu_gru": 18.780632999572028,
+        "last_pose": 13.100363670709038,
+        "constant_velocity": 26.002474900369272
+      },
+      "horizons": [
+        {
+          "offset": 1,
+          "target_joints": 337,
+          "mpjpe_px": {
+            "penn_gru": 9.457474462621644,
+            "ntu_gru": 14.94140432602574,
+            "last_pose": 7.736820445525894,
+            "constant_velocity": 9.325276380388248
+          }
+        },
+        {
+          "offset": 2,
+          "target_joints": 336,
+          "mpjpe_px": {
+            "penn_gru": 9.724231142639404,
+            "ntu_gru": 15.196603986124197,
+            "last_pose": 8.769885397516191,
+            "constant_velocity": 12.185905877611644
+          }
+        },
+        {
+          "offset": 3,
+          "target_joints": 337,
+          "mpjpe_px": {
+            "penn_gru": 10.249481104137459,
+            "ntu_gru": 15.938476310639423,
+            "last_pose": 10.041608872765382,
+            "constant_velocity": 15.430366945240193
+          }
+        },
+        {
+          "offset": 4,
+          "target_joints": 337,
+          "mpjpe_px": {
+            "penn_gru": 10.8296409723313,
+            "ntu_gru": 16.78984063182811,
+            "last_pose": 11.40504441248358,
+            "constant_velocity": 19.175811947807006
+          }
+        },
+        {
+          "offset": 5,
+          "target_joints": 338,
+          "mpjpe_px": {
+            "penn_gru": 11.604249280761685,
+            "ntu_gru": 17.85965801413948,
+            "last_pose": 12.80775462778164,
+            "constant_velocity": 23.367268165364067
+          }
+        },
+        {
+          "offset": 6,
+          "target_joints": 340,
+          "mpjpe_px": {
+            "penn_gru": 12.67645338247804,
+            "ntu_gru": 19.2984409030746,
+            "last_pose": 14.47650574813323,
+            "constant_velocity": 27.692515509268816
+          }
+        },
+        {
+          "offset": 7,
+          "target_joints": 338,
+          "mpjpe_px": {
+            "penn_gru": 13.053080144145433,
+            "ntu_gru": 20.112072403967026,
+            "last_pose": 15.051671637756717,
+            "constant_velocity": 31.710320085904304
+          }
+        },
+        {
+          "offset": 8,
+          "target_joints": 338,
+          "mpjpe_px": {
+            "penn_gru": 13.56040508665982,
+            "ntu_gru": 21.23463790938699,
+            "last_pose": 15.776048026758538,
+            "constant_velocity": 36.05722574898477
+          }
+        },
+        {
+          "offset": 9,
+          "target_joints": 338,
+          "mpjpe_px": {
+            "penn_gru": 14.172707560147055,
+            "ntu_gru": 22.483853666740057,
+            "last_pose": 16.776594735902442,
+            "constant_velocity": 40.265104209353936
+          }
+        },
+        {
+          "offset": 10,
+          "target_joints": 338,
+          "mpjpe_px": {
+            "penn_gru": 15.039291514182937,
+            "ntu_gru": 23.90141328887121,
+            "last_pose": 18.098002039204687,
+            "constant_velocity": 44.6223825695952
+          }
+        }
+      ],
+      "all_manual_target_joints": 3407,
+      "mpjpe_px_on_all_manual_targets_gru_only": {
+        "penn_gru": 12.160015127555713,
+        "ntu_gru": 18.72901773763291
+      },
+      "videos": {
+        "1763": {
+          "windows": 4,
+          "frames": 60,
+          "history_starts": [
+            0,
+            10,
+            20,
+            30
+          ],
+          "paired_target_joints": 470,
+          "mpjpe_px": {
+            "penn_gru": 13.27217061665464,
+            "ntu_gru": 24.572116374969482,
+            "last_pose": 18.090362506787827,
+            "constant_velocity": 24.67760356509305
+          },
+          "pose_npz_sha256": "dea05e6ed97cc1700ef38c17dfe63e24ad6511066d70c7baaf1f639ae1773e33",
+          "manual_npz_sha256": "09dfdee80c91b4845d9b49df61a6e818bf386fc9286f51fb710f712e379eb173"
+        },
+        "1010": {
+          "windows": 5,
+          "frames": 60,
+          "history_starts": [
+            0,
+            10,
+            20,
+            30,
+            40
+          ],
+          "paired_target_joints": 580,
+          "mpjpe_px": {
+            "penn_gru": 20.485446179221416,
+            "ntu_gru": 23.674464795301702,
+            "last_pose": 18.447944079699187,
+            "constant_velocity": 50.512762211622864
+          },
+          "pose_npz_sha256": "fbb9dd9e0e754a9e92089bdab0390faea4b797f8734b6cc5658402bd4e345cb3",
+          "manual_npz_sha256": "a9b6c27531776e621cfabc6694893bba072c6610d92b15fc03c318c85fed60ea"
+        },
+        "0065": {
+          "windows": 5,
+          "frames": 60,
+          "history_starts": [
+            0,
+            10,
+            20,
+            30,
+            40
+          ],
+          "paired_target_joints": 600,
+          "mpjpe_px": {
+            "penn_gru": 13.3120841178298,
+            "ntu_gru": 18.44055615246296,
+            "last_pose": 15.180552382220824,
+            "constant_velocity": 43.1946388672789
+          },
+          "pose_npz_sha256": "d850921dd9c16b0642646a7575e8b876a84c74fd09e2e2129fe4059f77a12c28",
+          "manual_npz_sha256": "5e9927bf1345c0f04574ee85e5b79c6f2c35b7c02d1d020f059be96c6c6b9d1f"
+        },
+        "0708": {
+          "windows": 5,
+          "frames": 60,
+          "history_starts": [
+            0,
+            10,
+            20,
+            30,
+            40
+          ],
+          "paired_target_joints": 552,
+          "mpjpe_px": {
+            "penn_gru": 11.07271597178086,
+            "ntu_gru": 18.778723453320023,
+            "last_pose": 13.58813047171503,
+            "constant_velocity": 20.09887010431376
+          },
+          "pose_npz_sha256": "91afab95d327892d5d2445017c803ac1bca07212128cd10b70a5c128b3b12cbd",
+          "manual_npz_sha256": "a04dc9dc9056a5020323c8db1bf19afc61ac3c1981a2250b2ecb83609d71aeaf"
+        },
+        "2218": {
+          "windows": 5,
+          "frames": 60,
+          "history_starts": [
+            0,
+            10,
+            20,
+            30,
+            40
+          ],
+          "paired_target_joints": 582,
+          "mpjpe_px": {
+            "penn_gru": 7.026706823035819,
+            "ntu_gru": 8.932561807718473,
+            "last_pose": 5.161607863602334,
+            "constant_velocity": 7.048700218348159
+          },
+          "pose_npz_sha256": "13cd6797f5ceb3a9663b1fe761a750325e7ec4facdba3d2af40cee6bff6e6e6f",
+          "manual_npz_sha256": "a9d30963772a68a50726981cf140c03db96f6bee05beb3915d2b38c1a5a7edef"
+        },
+        "1158": {
+          "windows": 5,
+          "frames": 60,
+          "history_starts": [
+            0,
+            10,
+            20,
+            30,
+            40
+          ],
+          "paired_target_joints": 593,
+          "mpjpe_px": {
+            "penn_gru": 7.337279540931093,
+            "ntu_gru": 19.415132128569166,
+            "last_pose": 9.147748642888478,
+            "constant_velocity": 9.782089098119515
+          },
+          "pose_npz_sha256": "7ee2dac74b98864587fbae0b876bcfcb92e1cfc537986b946127905b67bdee5e",
+          "manual_npz_sha256": "c9dbfe4fcd3b6dff4884c20f7243e25bac02121151d807652c7c58f94d13f5c9"
+        }
+      }
+    },
+    "1": {
+      "windows": 235,
+      "paired_target_joints": 27287,
+      "mpjpe_px": {
+        "penn_gru": 11.978652277607438,
+        "ntu_gru": 19.202888710349967,
+        "last_pose": 13.347084533654659,
+        "constant_velocity": 26.02245483170483
+      },
+      "horizons": [
+        {
+          "offset": 1,
+          "target_joints": 2728,
+          "mpjpe_px": {
+            "penn_gru": 8.946302376048438,
+            "ntu_gru": 14.77118301131596,
+            "last_pose": 7.486678398973541,
+            "constant_velocity": 9.123994058892514
+          }
+        },
+        {
+          "offset": 2,
+          "target_joints": 2729,
+          "mpjpe_px": {
+            "penn_gru": 9.268843391945005,
+            "ntu_gru": 15.129906567145984,
+            "last_pose": 8.687650432606109,
+            "constant_velocity": 12.12566988461454
+          }
+        },
+        {
+          "offset": 3,
+          "target_joints": 2730,
+          "mpjpe_px": {
+            "penn_gru": 9.918830759853343,
+            "ntu_gru": 16.00526276121646,
+            "last_pose": 10.056061672394065,
+            "constant_velocity": 15.613495441084051
+          }
+        },
+        {
+          "offset": 4,
+          "target_joints": 2730,
+          "mpjpe_px": {
+            "penn_gru": 10.643700914082181,
+            "ntu_gru": 17.07059027551513,
+            "last_pose": 11.466605199374696,
+            "constant_velocity": 19.45705387503482
+          }
+        },
+        {
+          "offset": 5,
+          "target_joints": 2730,
+          "mpjpe_px": {
+            "penn_gru": 11.554298993874164,
+            "ntu_gru": 18.34129760384341,
+            "last_pose": 12.866679956094659,
+            "constant_velocity": 23.49721453895335
+          }
+        },
+        {
+          "offset": 6,
+          "target_joints": 2730,
+          "mpjpe_px": {
+            "penn_gru": 12.321044549869967,
+            "ntu_gru": 19.701493837747165,
+            "last_pose": 14.226854016715762,
+            "constant_velocity": 27.64799644793128
+          }
+        },
+        {
+          "offset": 7,
+          "target_joints": 2729,
+          "mpjpe_px": {
+            "penn_gru": 13.165163969330983,
+            "ntu_gru": 20.934426202496446,
+            "last_pose": 15.455622594785144,
+            "constant_velocity": 31.78399624813385
+          }
+        },
+        {
+          "offset": 8,
+          "target_joints": 2728,
+          "mpjpe_px": {
+            "penn_gru": 13.85682667423138,
+            "ntu_gru": 22.24043811228443,
+            "last_pose": 16.62802084810114,
+            "constant_velocity": 36.076495889066294
+          }
+        },
+        {
+          "offset": 9,
+          "target_joints": 2727,
+          "mpjpe_px": {
+            "penn_gru": 14.701610541055175,
+            "ntu_gru": 23.429479471505847,
+            "last_pose": 17.741856481605367,
+            "constant_velocity": 40.3195112125752
+          }
+        },
+        {
+          "offset": 10,
+          "target_joints": 2726,
+          "mpjpe_px": {
+            "penn_gru": 15.416526511836297,
+            "ntu_gru": 24.415211937332188,
+            "last_pose": 18.864905759730455,
+            "constant_velocity": 44.61407807576508
+          }
+        }
+      ],
+      "all_manual_target_joints": 27657,
+      "mpjpe_px_on_all_manual_targets_gru_only": {
+        "penn_gru": 12.2127136214785,
+        "ntu_gru": 19.20857065850653
+      },
+      "videos": {
+        "1763": {
+          "windows": 30,
+          "frames": 60,
+          "history_starts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "paired_target_joints": 3550,
+          "mpjpe_px": {
+            "penn_gru": 13.490022921868613,
+            "ntu_gru": 24.915772178072324,
+            "last_pose": 17.463265537584963,
+            "constant_velocity": 36.302443514722334
+          },
+          "pose_npz_sha256": "dea05e6ed97cc1700ef38c17dfe63e24ad6511066d70c7baaf1f639ae1773e33",
+          "manual_npz_sha256": "09dfdee80c91b4845d9b49df61a6e818bf386fc9286f51fb710f712e379eb173"
+        },
+        "1010": {
+          "windows": 41,
+          "frames": 60,
+          "history_starts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40
+          ],
+          "paired_target_joints": 4630,
+          "mpjpe_px": {
+            "penn_gru": 19.60405666192201,
+            "ntu_gru": 26.431296736607027,
+            "last_pose": 18.137224765730213,
+            "constant_velocity": 51.288114803990844
+          },
+          "pose_npz_sha256": "fbb9dd9e0e754a9e92089bdab0390faea4b797f8734b6cc5658402bd4e345cb3",
+          "manual_npz_sha256": "a9b6c27531776e621cfabc6694893bba072c6610d92b15fc03c318c85fed60ea"
+        },
+        "0065": {
+          "windows": 41,
+          "frames": 60,
+          "history_starts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40
+          ],
+          "paired_target_joints": 4920,
+          "mpjpe_px": {
+            "penn_gru": 12.559832243254878,
+            "ntu_gru": 15.418623707255696,
+            "last_pose": 13.318380927639764,
+            "constant_velocity": 23.76276840334531
+          },
+          "pose_npz_sha256": "d850921dd9c16b0642646a7575e8b876a84c74fd09e2e2129fe4059f77a12c28",
+          "manual_npz_sha256": "5e9927bf1345c0f04574ee85e5b79c6f2c35b7c02d1d020f059be96c6c6b9d1f"
+        },
+        "0708": {
+          "windows": 41,
+          "frames": 60,
+          "history_starts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40
+          ],
+          "paired_target_joints": 4575,
+          "mpjpe_px": {
+            "penn_gru": 11.88236180082615,
+            "ntu_gru": 20.43580246906463,
+            "last_pose": 16.812586042612303,
+            "constant_velocity": 21.49533708091805
+          },
+          "pose_npz_sha256": "91afab95d327892d5d2445017c803ac1bca07212128cd10b70a5c128b3b12cbd",
+          "manual_npz_sha256": "a04dc9dc9056a5020323c8db1bf19afc61ac3c1981a2250b2ecb83609d71aeaf"
+        },
+        "2218": {
+          "windows": 41,
+          "frames": 60,
+          "history_starts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40
+          ],
+          "paired_target_joints": 4730,
+          "mpjpe_px": {
+            "penn_gru": 6.45452922220651,
+            "ntu_gru": 8.522930200130189,
+            "last_pose": 5.005935160462482,
+            "constant_velocity": 8.739882231497424
+          },
+          "pose_npz_sha256": "13cd6797f5ceb3a9663b1fe761a750325e7ec4facdba3d2af40cee6bff6e6e6f",
+          "manual_npz_sha256": "a9d30963772a68a50726981cf140c03db96f6bee05beb3915d2b38c1a5a7edef"
+        },
+        "1158": {
+          "windows": 41,
+          "frames": 60,
+          "history_starts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40
+          ],
+          "paired_target_joints": 4882,
+          "mpjpe_px": {
+            "penn_gru": 8.504510013337008,
+            "ntu_gru": 21.19918974485616,
+            "last_pose": 10.67387622452903,
+            "constant_velocity": 17.84994844906719
+          },
+          "pose_npz_sha256": "7ee2dac74b98864587fbae0b876bcfcb92e1cfc537986b946127905b67bdee5e",
+          "manual_npz_sha256": "c9dbfe4fcd3b6dff4884c20f7243e25bac02121151d807652c7c58f94d13f5c9"
+        }
+      }
+    }
+  },
+  "note": "Cached detector outputs matched the GUI detector yet this comparison uses strict eligible_histories and no GUI fallback policies."
+}

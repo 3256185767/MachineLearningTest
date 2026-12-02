@@ -1,0 +1,486 @@
+{
+  "set": "NTU120 cross-subject validation sample",
+  "sampling_seed": 42,
+  "actions": [
+    1,
+    9,
+    23
+  ],
+  "requested_sequences_per_action": 6,
+  "archive": "D:\\\u5b66\u4e60\u8d44\u6599\\\u59273\u4e0a\\\u673a\u5668\u5b66\u4e60\u4e0e\u6570\u636e\u6316\u6398\\\u5b9e\u9a8c\\ntu_coco17_2d.zip",
+  "archive_sha256": "fab0503b60bad8ad75490870b4bb520adf4a8e849bcacc75697961782f7be1cf",
+  "index_sha256": "c551cb6eb8c9ab7907a5fe992f05fd6031c7ac7c41589ad5a03304b16a1e3a83",
+  "validation_manifest": "results\\motion_prediction\\ntu120\\split.json",
+  "validation_manifest_sha256": "66e15792579f9eba7d9030f44cb2c4c131490b7111e50b7324bf55f1939affc8",
+  "checkpoint": "results\\motion_prediction\\forecast_gru_seed42\\best.pt",
+  "checkpoint_sha256": "8eb20f1bb64d4f9de07f57070687277a7a3c9946ef74443a7ff57013928f4386",
+  "penn_training_manifest_sha256": "e049c2ebf4ce4909061aca7c7f1ffa32f453ae97e630c2970d1897585c08e35a",
+  "device": "cuda",
+  "history_frames": 10,
+  "future_frames": 10,
+  "stride": 20,
+  "min_visible_history_joints_per_frame": 6,
+  "min_archive_score_inclusive": 1.0,
+  "joint_order": "penn",
+  "coco_common12_to_penn_indices": [
+    1,
+    0,
+    3,
+    2,
+    5,
+    4,
+    7,
+    6,
+    9,
+    8,
+    11,
+    10
+  ],
+  "start_frame_base": 0,
+  "error_units": "fraction of maximum visible body span in last history frame",
+  "reference": "future 2D joint coordinates from the converted NTU archive",
+  "overall": {
+    "selected_sequences": 18,
+    "sequences_with_scored_targets": 17,
+    "candidate_windows": 55,
+    "history_eligible_windows": 50,
+    "windows_with_scored_targets": 50,
+    "valid_joint_targets": 5597,
+    "joint_target_slots_in_eligible_windows": 6000,
+    "valid_target_fraction_in_eligible_windows": 0.9328333333333333,
+    "mpjpe_normalized": {
+      "penn_gru": 0.08423386502304052,
+      "last_pose": 0.02461823579049637,
+      "constant_velocity": 0.024658930588477793
+    }
+  },
+  "by_action": {
+    "A001": {
+      "selected_sequences": 6,
+      "sequences_with_scored_targets": 6,
+      "candidate_windows": 22,
+      "history_eligible_windows": 22,
+      "windows_with_scored_targets": 22,
+      "valid_joint_targets": 2513,
+      "joint_target_slots_in_eligible_windows": 2640,
+      "valid_target_fraction_in_eligible_windows": 0.9518939393939394,
+      "mpjpe_normalized": {
+        "penn_gru": 0.06868234558595761,
+        "last_pose": 0.012211760975885447,
+        "constant_velocity": 0.012367469565223183
+      }
+    },
+    "A009": {
+      "selected_sequences": 6,
+      "sequences_with_scored_targets": 5,
+      "candidate_windows": 17,
+      "history_eligible_windows": 14,
+      "windows_with_scored_targets": 14,
+      "valid_joint_targets": 1506,
+      "joint_target_slots_in_eligible_windows": 1680,
+      "valid_target_fraction_in_eligible_windows": 0.8964285714285715,
+      "mpjpe_normalized": {
+        "penn_gru": 0.10774964012191995,
+        "last_pose": 0.05149425766381933,
+        "constant_velocity": 0.04803102600232944
+      }
+    },
+    "A023": {
+      "selected_sequences": 6,
+      "sequences_with_scored_targets": 6,
+      "candidate_windows": 16,
+      "history_eligible_windows": 14,
+      "windows_with_scored_targets": 14,
+      "valid_joint_targets": 1578,
+      "joint_target_slots_in_eligible_windows": 1680,
+      "valid_target_fraction_in_eligible_windows": 0.9392857142857143,
+      "mpjpe_normalized": {
+        "penn_gru": 0.08655719268240486,
+        "last_pose": 0.018726082601581838,
+        "constant_velocity": 0.021927666873761863
+      }
+    }
+  },
+  "sequences": [
+    {
+      "sequence_id": "S011C003P002R002A001",
+      "action": 1,
+      "body_index": 0,
+      "frames": 77,
+      "candidate_windows": 3,
+      "eligible_starts": [
+        0,
+        20,
+        40
+      ],
+      "windows_with_scored_targets": 3,
+      "valid_joint_targets": 295,
+      "joint_target_slots": 360,
+      "sum_joint_distances": {
+        "penn_gru": 24.928614627569914,
+        "last_pose": 13.632421821341268,
+        "constant_velocity": 14.842325837074895
+      }
+    },
+    {
+      "sequence_id": "S002C001P014R002A001",
+      "action": 1,
+      "body_index": 0,
+      "frames": 102,
+      "candidate_windows": 5,
+      "eligible_starts": [
+        0,
+        20,
+        40,
+        60,
+        80
+      ],
+      "windows_with_scored_targets": 5,
+      "valid_joint_targets": 593,
+      "joint_target_slots": 600,
+      "sum_joint_distances": {
+        "penn_gru": 39.9921343162423,
+        "last_pose": 4.033055848909953,
+        "constant_velocity": 3.645332266156288
+      }
+    },
+    {
+      "sequence_id": "S002C002P014R002A001",
+      "action": 1,
+      "body_index": 0,
+      "frames": 103,
+      "candidate_windows": 5,
+      "eligible_starts": [
+        0,
+        20,
+        40,
+        60,
+        80
+      ],
+      "windows_with_scored_targets": 5,
+      "valid_joint_targets": 598,
+      "joint_target_slots": 600,
+      "sum_joint_distances": {
+        "penn_gru": 41.55971692688763,
+        "last_pose": 4.207806247488861,
+        "constant_velocity": 3.40401312249287
+      }
+    },
+    {
+      "sequence_id": "S008C003P034R001A001",
+      "action": 1,
+      "body_index": 0,
+      "frames": 64,
+      "candidate_windows": 3,
+      "eligible_starts": [
+        0,
+        20,
+        40
+      ],
+      "windows_with_scored_targets": 3,
+      "valid_joint_targets": 358,
+      "joint_target_slots": 360,
+      "sum_joint_distances": {
+        "penn_gru": 22.739373076939955,
+        "last_pose": 2.831899397795496,
+        "constant_velocity": 2.345531558552466
+      }
+    },
+    {
+      "sequence_id": "S008C001P034R001A001",
+      "action": 1,
+      "body_index": 0,
+      "frames": 63,
+      "candidate_windows": 3,
+      "eligible_starts": [
+        0,
+        20,
+        40
+      ],
+      "windows_with_scored_targets": 3,
+      "valid_joint_targets": 311,
+      "joint_target_slots": 360,
+      "sum_joint_distances": {
+        "penn_gru": 17.156699634389952,
+        "last_pose": 3.0234724185283994,
+        "constant_velocity": 3.3111452928478684
+      }
+    },
+    {
+      "sequence_id": "S001C003P002R001A001",
+      "action": 1,
+      "body_index": 0,
+      "frames": 66,
+      "candidate_windows": 3,
+      "eligible_starts": [
+        0,
+        20,
+        40
+      ],
+      "windows_with_scored_targets": 3,
+      "valid_joint_targets": 358,
+      "joint_target_slots": 360,
+      "sum_joint_distances": {
+        "penn_gru": 26.222195875481702,
+        "last_pose": 2.9594995983361514,
+        "constant_velocity": 3.531102940281471
+      }
+    },
+    {
+      "sequence_id": "S002C003P014R002A009",
+      "action": 9,
+      "body_index": 0,
+      "frames": 70,
+      "candidate_windows": 3,
+      "eligible_starts": [
+        0,
+        20,
+        40
+      ],
+      "windows_with_scored_targets": 3,
+      "valid_joint_targets": 322,
+      "joint_target_slots": 360,
+      "sum_joint_distances": {
+        "penn_gru": 34.426169724203646,
+        "last_pose": 14.41317301507297,
+        "constant_velocity": 14.437290189442137
+      }
+    },
+    {
+      "sequence_id": "S003C001P002R002A009",
+      "action": 9,
+      "body_index": 0,
+      "frames": 62,
+      "candidate_windows": 3,
+      "eligible_starts": [
+        0,
+        20,
+        40
+      ],
+      "windows_with_scored_targets": 3,
+      "valid_joint_targets": 360,
+      "joint_target_slots": 360,
+      "sum_joint_distances": {
+        "penn_gru": 32.25393895432353,
+        "last_pose": 13.882953825435834,
+        "constant_velocity": 8.34970786090014
+      }
+    },
+    {
+      "sequence_id": "S008C002P034R001A009",
+      "action": 9,
+      "body_index": 0,
+      "frames": 65,
+      "candidate_windows": 3,
+      "eligible_starts": [
+        0,
+        20,
+        40
+      ],
+      "windows_with_scored_targets": 3,
+      "valid_joint_targets": 230,
+      "joint_target_slots": 360,
+      "sum_joint_distances": {
+        "penn_gru": 35.100873875431716,
+        "last_pose": 26.71385788808402,
+        "constant_velocity": 26.455331724020652
+      }
+    },
+    {
+      "sequence_id": "S001C002P002R001A009",
+      "action": 9,
+      "body_index": 0,
+      "frames": 62,
+      "candidate_windows": 3,
+      "eligible_starts": [],
+      "windows_with_scored_targets": 0,
+      "valid_joint_targets": 0,
+      "joint_target_slots": 0,
+      "sum_joint_distances": {
+        "penn_gru": 0.0,
+        "last_pose": 0.0,
+        "constant_velocity": 0.0
+      }
+    },
+    {
+      "sequence_id": "S011C001P002R002A009",
+      "action": 9,
+      "body_index": 0,
+      "frames": 52,
+      "candidate_windows": 2,
+      "eligible_starts": [
+        0,
+        20
+      ],
+      "windows_with_scored_targets": 2,
+      "valid_joint_targets": 239,
+      "joint_target_slots": 240,
+      "sum_joint_distances": {
+        "penn_gru": 20.265646593412384,
+        "last_pose": 12.565041887777625,
+        "constant_velocity": 10.63369338362827
+      }
+    },
+    {
+      "sequence_id": "S002C003P014R001A009",
+      "action": 9,
+      "body_index": 0,
+      "frames": 70,
+      "candidate_windows": 3,
+      "eligible_starts": [
+        0,
+        20,
+        40
+      ],
+      "windows_with_scored_targets": 3,
+      "valid_joint_targets": 355,
+      "joint_target_slots": 360,
+      "sum_joint_distances": {
+        "penn_gru": 40.22432887624018,
+        "last_pose": 9.975325425341453,
+        "constant_velocity": 12.45870200151694
+      }
+    },
+    {
+      "sequence_id": "S001C003P002R001A023",
+      "action": 23,
+      "body_index": 1,
+      "frames": 60,
+      "candidate_windows": 3,
+      "eligible_starts": [
+        20
+      ],
+      "windows_with_scored_targets": 1,
+      "valid_joint_targets": 61,
+      "joint_target_slots": 120,
+      "sum_joint_distances": {
+        "penn_gru": 6.5397093165665865,
+        "last_pose": 2.1594018862233497,
+        "constant_velocity": 2.6465158570936183
+      }
+    },
+    {
+      "sequence_id": "S003C001P002R002A023",
+      "action": 23,
+      "body_index": 0,
+      "frames": 57,
+      "candidate_windows": 2,
+      "eligible_starts": [
+        0,
+        20
+      ],
+      "windows_with_scored_targets": 2,
+      "valid_joint_targets": 240,
+      "joint_target_slots": 240,
+      "sum_joint_distances": {
+        "penn_gru": 17.571103523252532,
+        "last_pose": 5.996260102103406,
+        "constant_velocity": 5.159917209066407
+      }
+    },
+    {
+      "sequence_id": "S002C002P014R001A023",
+      "action": 23,
+      "body_index": 0,
+      "frames": 71,
+      "candidate_windows": 3,
+      "eligible_starts": [
+        0,
+        20,
+        40
+      ],
+      "windows_with_scored_targets": 3,
+      "valid_joint_targets": 321,
+      "joint_target_slots": 360,
+      "sum_joint_distances": {
+        "penn_gru": 35.64296135655604,
+        "last_pose": 5.450000338081736,
+        "constant_velocity": 8.004324642085749
+      }
+    },
+    {
+      "sequence_id": "S002C001P014R002A023",
+      "action": 23,
+      "body_index": 0,
+      "frames": 65,
+      "candidate_windows": 3,
+      "eligible_starts": [
+        0,
+        20,
+        40
+      ],
+      "windows_with_scored_targets": 3,
+      "valid_joint_targets": 357,
+      "joint_target_slots": 360,
+      "sum_joint_distances": {
+        "penn_gru": 30.35020787641406,
+        "last_pose": 9.252404235223366,
+        "constant_velocity": 8.08494956566392
+      }
+    },
+    {
+      "sequence_id": "S008C002P034R002A023",
+      "action": 23,
+      "body_index": 0,
+      "frames": 62,
+      "candidate_windows": 3,
+      "eligible_starts": [
+        0,
+        20,
+        40
+      ],
+      "windows_with_scored_targets": 3,
+      "valid_joint_targets": 360,
+      "joint_target_slots": 360,
+      "sum_joint_distances": {
+        "penn_gru": 28.195457470836118,
+        "last_pose": 4.549006902598194,
+        "constant_velocity": 7.132051101787511
+      }
+    },
+    {
+      "sequence_id": "S008C003P034R001A023",
+      "action": 23,
+      "body_index": 0,
+      "frames": 57,
+      "candidate_windows": 2,
+      "eligible_starts": [
+        0,
+        20
+      ],
+      "windows_with_scored_targets": 2,
+      "valid_joint_targets": 239,
+      "joint_target_slots": 240,
+      "sum_joint_distances": {
+        "penn_gru": 18.28781050920952,
+        "last_pose": 2.1426848810660886,
+        "constant_velocity": 3.574099951099015
+      }
+    }
+  ],
+  "replay": {
+    "video": "replay.mp4",
+    "last_forecast_frames": "replay.png",
+    "frames": 60,
+    "playback_fps": 6,
+    "frame_numbers_in_video": "one-based",
+    "selection": "One illustration per action, up to three actions. Prefer visible reference wrists at the final frame, then frames with both forearms visible, then wrist motion in the history. This ranking does not affect scoring.",
+    "examples": [
+      {
+        "sequence_id": "S002C001P014R002A001",
+        "action": 1,
+        "history_start_zero_based": 80
+      },
+      {
+        "sequence_id": "S011C001P002R002A009",
+        "action": 9,
+        "history_start_zero_based": 20
+      },
+      {
+        "sequence_id": "S002C001P014R002A023",
+        "action": 23,
+        "history_start_zero_based": 0
+      }
+    ]
+  }
+}

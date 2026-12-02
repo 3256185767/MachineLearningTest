@@ -1,0 +1,345 @@
+{
+  "samples": 632,
+  "threshold": 0.5,
+  "map": 0.8073356945559444,
+  "map_voc11": 0.7888716732031156,
+  "ap_valid_classes": 7,
+  "per_class": {
+    "InteractingWithComputer": {
+      "support": 39,
+      "ap": 0.8580251246974393,
+      "ap_voc11": 0.8383858563701714
+    },
+    "Photographing": {
+      "support": 77,
+      "ap": 0.7259245084395447,
+      "ap_voc11": 0.7048017548263167
+    },
+    "PlayingMusic": {
+      "support": 118,
+      "ap": 0.9076891743471407,
+      "ap_voc11": 0.8712353519808317
+    },
+    "RidingBike": {
+      "support": 139,
+      "ap": 0.9728535916914446,
+      "ap_voc11": 0.9402191372839525
+    },
+    "RidingHorse": {
+      "support": 57,
+      "ap": 0.9312145097904528,
+      "ap_voc11": 0.9008722945064604
+    },
+    "Running": {
+      "support": 81,
+      "ap": 0.6403705614207728,
+      "ap_voc11": 0.6424899952941066
+    },
+    "Walking": {
+      "support": 122,
+      "ap": 0.6152723915048158,
+      "ap_voc11": 0.6240973221599697
+    }
+  },
+  "micro_f1": 0.7162629757785467,
+  "macro_f1": 0.7061623415111798,
+  "exact_match_accuracy": 0.6091772151898734,
+  "top1_hits_any_true_label": 0.7294303797468354,
+  "multilabel_confusion_matrices": [
+    [
+      [
+        577,
+        16
+      ],
+      [
+        5,
+        34
+      ]
+    ],
+    [
+      [
+        536,
+        19
+      ],
+      [
+        34,
+        43
+      ]
+    ],
+    [
+      [
+        510,
+        4
+      ],
+      [
+        47,
+        71
+      ]
+    ],
+    [
+      [
+        489,
+        4
+      ],
+      [
+        15,
+        124
+      ]
+    ],
+    [
+      [
+        562,
+        13
+      ],
+      [
+        9,
+        48
+      ]
+    ],
+    [
+      [
+        519,
+        32
+      ],
+      [
+        34,
+        47
+      ]
+    ],
+    [
+      [
+        489,
+        21
+      ],
+      [
+        75,
+        47
+      ]
+    ]
+  ],
+  "classification_report": {
+    "InteractingWithComputer": {
+      "precision": 0.68,
+      "recall": 0.8717948717948718,
+      "f1-score": 0.7640449438202247,
+      "support": 39.0
+    },
+    "Photographing": {
+      "precision": 0.6935483870967742,
+      "recall": 0.5584415584415584,
+      "f1-score": 0.6187050359712231,
+      "support": 77.0
+    },
+    "PlayingMusic": {
+      "precision": 0.9466666666666667,
+      "recall": 0.6016949152542372,
+      "f1-score": 0.7357512953367875,
+      "support": 118.0
+    },
+    "RidingBike": {
+      "precision": 0.96875,
+      "recall": 0.8920863309352518,
+      "f1-score": 0.9288389513108615,
+      "support": 139.0
+    },
+    "RidingHorse": {
+      "precision": 0.7868852459016393,
+      "recall": 0.8421052631578947,
+      "f1-score": 0.8135593220338984,
+      "support": 57.0
+    },
+    "Running": {
+      "precision": 0.5949367088607594,
+      "recall": 0.5802469135802469,
+      "f1-score": 0.5875,
+      "support": 81.0
+    },
+    "Walking": {
+      "precision": 0.6911764705882353,
+      "recall": 0.38524590163934425,
+      "f1-score": 0.49473684210526314,
+      "support": 122.0
+    },
+    "micro avg": {
+      "precision": 0.7915869980879541,
+      "recall": 0.6540284360189573,
+      "f1-score": 0.7162629757785467,
+      "support": 633.0
+    },
+    "macro avg": {
+      "precision": 0.7659947827305821,
+      "recall": 0.6759451078290578,
+      "f1-score": 0.7061623415111798,
+      "support": 633.0
+    },
+    "weighted avg": {
+      "precision": 0.7956587745955733,
+      "recall": 0.6540284360189573,
+      "f1-score": 0.707241048583725,
+      "support": 633.0
+    },
+    "samples avg": {
+      "precision": 0.6329113924050633,
+      "recall": 0.6542721518987342,
+      "f1-score": 0.6397679324894514,
+      "support": 633.0
+    }
+  },
+  "single_label_subset": {
+    "samples": 631,
+    "excluded_multilabel_or_empty": 1,
+    "accuracy": 0.7290015847860539,
+    "macro_f1": 0.7195290484613582,
+    "confusion_matrix": [
+      [
+        36,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        3,
+        50,
+        5,
+        1,
+        1,
+        7,
+        9
+      ],
+      [
+        13,
+        6,
+        84,
+        4,
+        10,
+        0,
+        1
+      ],
+      [
+        1,
+        2,
+        2,
+        128,
+        1,
+        3,
+        2
+      ],
+      [
+        0,
+        0,
+        1,
+        2,
+        53,
+        1,
+        0
+      ],
+      [
+        2,
+        5,
+        0,
+        0,
+        1,
+        50,
+        23
+      ],
+      [
+        3,
+        18,
+        2,
+        2,
+        6,
+        31,
+        59
+      ]
+    ],
+    "classification_report": {
+      "InteractingWithComputer": {
+        "precision": 0.6206896551724138,
+        "recall": 0.9230769230769231,
+        "f1-score": 0.7422680412371134,
+        "support": 39.0
+      },
+      "Photographing": {
+        "precision": 0.6097560975609756,
+        "recall": 0.6578947368421053,
+        "f1-score": 0.6329113924050633,
+        "support": 76.0
+      },
+      "PlayingMusic": {
+        "precision": 0.8842105263157894,
+        "recall": 0.711864406779661,
+        "f1-score": 0.7887323943661971,
+        "support": 118.0
+      },
+      "RidingBike": {
+        "precision": 0.9343065693430657,
+        "recall": 0.920863309352518,
+        "f1-score": 0.927536231884058,
+        "support": 139.0
+      },
+      "RidingHorse": {
+        "precision": 0.7361111111111112,
+        "recall": 0.9298245614035088,
+        "f1-score": 0.8217054263565892,
+        "support": 57.0
+      },
+      "Running": {
+        "precision": 0.5376344086021505,
+        "recall": 0.6172839506172839,
+        "f1-score": 0.5747126436781609,
+        "support": 81.0
+      },
+      "Walking": {
+        "precision": 0.6276595744680851,
+        "recall": 0.48760330578512395,
+        "f1-score": 0.5488372093023256,
+        "support": 121.0
+      },
+      "accuracy": 0.7290015847860539,
+      "macro avg": {
+        "precision": 0.7071954203676559,
+        "recall": 0.749773027693875,
+        "f1-score": 0.7195290484613582,
+        "support": 631.0
+      },
+      "weighted avg": {
+        "precision": 0.7388388972282939,
+        "recall": 0.7290015847860539,
+        "f1-score": 0.7271726053311657,
+        "support": 631.0
+      }
+    }
+  },
+  "definitions": {
+    "map": "sklearn non-interpolated AP, macro across classes with positives",
+    "map_voc11": "11-point interpolated AP; ties preserve manifest order",
+    "exact_match_accuracy": "All thresholded labels must match; not single-label accuracy",
+    "single_label_subset": "Argmax accuracy and macro F1 only for rows with exactly one positive"
+  },
+  "split": "test",
+  "loss": 0.19832418217689177,
+  "checkpoint_epoch": 15,
+  "checkpoint_sha256": "1293be6c6f41b78a1929392feeaf92aff28815f6f176004e299a168041ce6207",
+  "test_manifest_sha256": "9a098af217b7a26d5f0fc8f0c1b355a6b0462c66c6d22c513948fcd9eda6e799",
+  "performance": {
+    "pipeline_seconds": 4.092692199999874,
+    "samples_per_second": 154.42158098281112,
+    "definition": "Includes image loading, transforms, transfers, forward, loss and progress; not isolated model latency",
+    "batch_size": 32,
+    "workers": 0,
+    "peak_cuda_allocated_mib": 340.92626953125,
+    "parameters": 11180103,
+    "checkpoint_mib": 42.72846508026123
+  },
+  "environment": {
+    "python": "3.10.21",
+    "torch": "2.14.0+cu126",
+    "torchvision": "0.29.0+cu126",
+    "cuda_build": "12.6",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  }
+}

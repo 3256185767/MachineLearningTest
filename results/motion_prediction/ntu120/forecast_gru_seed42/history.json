@@ -1,0 +1,142 @@
+[
+  {
+    "epoch": 1,
+    "train_mse_normalized": 0.006985470878984057,
+    "mpjpe_normalized": 0.04181625371051209,
+    "valid_joint_targets": 13443098,
+    "epoch_seconds": 110.79536520000056
+  },
+  {
+    "epoch": 2,
+    "train_mse_normalized": 0.004935461726539294,
+    "mpjpe_normalized": 0.03804596091658166,
+    "valid_joint_targets": 13443098,
+    "epoch_seconds": 107.07072759999937
+  },
+  {
+    "epoch": 3,
+    "train_mse_normalized": 0.004550306820677078,
+    "mpjpe_normalized": 0.03514667817040019,
+    "valid_joint_targets": 13443098,
+    "epoch_seconds": 110.30021149999993
+  },
+  {
+    "epoch": 4,
+    "train_mse_normalized": 0.004327437028049391,
+    "mpjpe_normalized": 0.034452289869184555,
+    "valid_joint_targets": 13443098,
+    "epoch_seconds": 321.62924049999947
+  },
+  {
+    "epoch": 5,
+    "train_mse_normalized": 0.004199319337719853,
+    "mpjpe_normalized": 0.03337423025716935,
+    "valid_joint_targets": 13443098,
+    "epoch_seconds": 109.20660659999976
+  },
+  {
+    "epoch": 6,
+    "train_mse_normalized": 0.004079819811490985,
+    "mpjpe_normalized": 0.033847224060956665,
+    "valid_joint_targets": 13443098,
+    "epoch_seconds": 109.74923300000046
+  },
+  {
+    "epoch": 7,
+    "train_mse_normalized": 0.004001071343432694,
+    "mpjpe_normalized": 0.03381210688032676,
+    "valid_joint_targets": 13443098,
+    "epoch_seconds": 1141.122863399999
+  },
+  {
+    "epoch": 8,
+    "train_mse_normalized": 0.003919292539823348,
+    "mpjpe_normalized": 0.03419200640291598,
+    "valid_joint_targets": 13443098,
+    "epoch_seconds": 107.83042630000091
+  },
+  {
+    "epoch": 9,
+    "train_mse_normalized": 0.003867353488407013,
+    "mpjpe_normalized": 0.032540335004638404,
+    "valid_joint_targets": 13443098,
+    "epoch_seconds": 384.7392591000007
+  },
+  {
+    "epoch": 10,
+    "train_mse_normalized": 0.0038011513348036124,
+    "mpjpe_normalized": 0.03209483197019753,
+    "valid_joint_targets": 13443098,
+    "epoch_seconds": 109.26243550000072
+  },
+  {
+    "epoch": 11,
+    "train_mse_normalized": 0.0037745692561081193,
+    "mpjpe_normalized": 0.033103426465939625,
+    "valid_joint_targets": 13443098,
+    "epoch_seconds": 109.94661559999986
+  },
+  {
+    "epoch": 12,
+    "train_mse_normalized": 0.0037304782242384353,
+    "mpjpe_normalized": 0.03371779166799803,
+    "valid_joint_targets": 13443098,
+    "epoch_seconds": 285.3807111999995
+  },
+  {
+    "epoch": 13,
+    "train_mse_normalized": 0.0037206805856459624,
+    "mpjpe_normalized": 0.03245243298943516,
+    "valid_joint_targets": 13443098,
+    "epoch_seconds": 107.85497690000011
+  },
+  {
+    "epoch": 14,
+    "train_mse_normalized": 0.0037003950979016876,
+    "mpjpe_normalized": 0.03261746080820507,
+    "valid_joint_targets": 13443098,
+    "epoch_seconds": 241.78125829999954
+  },
+  {
+    "epoch": 15,
+    "train_mse_normalized": 0.0036530599549969077,
+    "mpjpe_normalized": 0.03186355084848037,
+    "valid_joint_targets": 13443098,
+    "epoch_seconds": 108.49607520000063
+  },
+  {
+    "epoch": 16,
+    "train_mse_normalized": 0.0036418790260682684,
+    "mpjpe_normalized": 0.032345330574388736,
+    "valid_joint_targets": 13443098,
+    "epoch_seconds": 112.11611489999996
+  },
+  {
+    "epoch": 17,
+    "train_mse_normalized": 0.0036185262974808637,
+    "mpjpe_normalized": 0.03272191673093527,
+    "valid_joint_targets": 13443098,
+    "epoch_seconds": 111.66602330000023
+  },
+  {
+    "epoch": 18,
+    "train_mse_normalized": 0.003619148424288814,
+    "mpjpe_normalized": 0.03147455522294146,
+    "valid_joint_targets": 13443098,
+    "epoch_seconds": 674.0569875000001
+  },
+  {
+    "epoch": 19,
+    "train_mse_normalized": 0.003581536773193621,
+    "mpjpe_normalized": 0.03185234676253368,
+    "valid_joint_targets": 13443098,
+    "epoch_seconds": 107.78624070000114
+  },
+  {
+    "epoch": 20,
+    "train_mse_normalized": 0.0035759198152536973,
+    "mpjpe_normalized": 0.03335250917284593,
+    "valid_joint_targets": 13443098,
+    "epoch_seconds": 108.03007489999982
+  }
+]

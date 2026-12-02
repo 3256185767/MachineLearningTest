@@ -1,0 +1,8 @@
+﻿class,中文,train,val,test
+InteractingWithComputer,使用电脑,40,30,39
+Photographing,拍照,40,30,77
+PlayingMusic,演奏乐器,40,30,118
+RidingBike,骑行（含摩托车）,40,30,139
+RidingHorse,骑马,40,30,57
+Running,跑步,40,30,81
+Walking,走路,40,30,122

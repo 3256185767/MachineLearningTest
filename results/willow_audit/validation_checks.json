@@ -1,0 +1,8 @@
+{
+  "manifest_records_validated": 1122,
+  "all_crops_valid": true,
+  "mixed_object_index_regression": "passed",
+  "multilabel_preservation": "passed",
+  "raw_files_equal_original_zip": true,
+  "figure_decoding": "passed"
+}
