@@ -1,13 +1,13 @@
-# 静态图片人体行为识别
+# 人体行为识别与姿态预测
 
-已完成 Willow Actions 数据核验，以及人物裁剪、ResNet18 训练、最终评估和单图预测代码。
-目前没有进行任何训练，也没有模型精度结论。训练与测试命令由用户在本机手动执行。
+Willow Actions 的 ResNet18 已完成训练和官方测试，非插值 mAP 为 80.73%。Penn Action 与 NTU 120 的双层 GRU 已完成骨架预测训练和最终测试，并接入可切换权重的视频演示。[团队同步与实验结果](团队同步进度.md) · [姿态预测说明](motion_prediction/README.md)
+
+在 `pytorch` 环境执行 `python motion_visual_test.py` 打开骨架预测演示。下文记录 Willow Actions 静态分类的复现流程。
 
 ## 环境与复现
 
 使用现有 Conda `pytorch` 环境。已验证 Python 3.10.21、PyTorch 2.14.0+cu126、torchvision 0.29.0+cu126 和 RTX 4060 Laptop 8 GB；不修改现有 CUDA 依赖。
-代码检查包括数据/指标回归测试、两张训练图片的随机初始化模型 CUDA/AMP 前向计算，以及内存中的检查点序列化。
-没有反向传播、参数更新、预训练权重下载或测试集模型推理；完整训练收敛和训练峰值显存尚未验证。
+初期代码检查包括数据和指标回归测试、两张训练图片的随机初始化模型 CUDA/AMP 前向计算，以及内存中的检查点序列化。实际训练和最终测试指标保存在 `results/willow_resnet18_seed42/`。
 
 在 PowerShell 执行：
 
@@ -155,7 +155,7 @@ conda activate pytorch
 - `test/metrics.json`、`test/predictions.csv`：手动最终测试后才生成的真实测试结果。
 - `test/classification_report.json`、两类混淆矩阵 PNG、`top1_error_examples.png`：评估后的报告和图；没有 top1 错误时不生成错误示例图。
 
-RTX 4060 Laptop 8 GB 的初始设置为 batch 32、workers 0、CUDA AMP 开启。batch 32 是待实测的起点，并非已完成训练压测的结论；OOM 时先改 16 或 8，并使用新的输出目录。
+Willow 基线在 RTX 4060 Laptop 8 GB 上使用 batch 32、workers 0 和 CUDA AMP 完成了训练。若更换模型或输入配置后显存不足，可用 batch 16 或 8，并选择新的输出目录。
 DataLoader 在 CUDA 下启用 pin_memory；张量使用 non_blocking 传输。只有 workers > 0 才启用 persistent_workers 和 prefetch_factor=2。
 确认 Windows 多进程稳定后可逐次试 workers 4、8，以实际每轮耗时为准，不追求 GPU 利用率必须 100%。不要同时运行多个 GPU 大训练。
 

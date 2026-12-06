@@ -72,16 +72,19 @@ def mean_error(totals, count, model_names=MODELS):
     return {name: float(total / count) if count else None for name, total in zip(model_names, totals)}
 
 
-def plot_horizon(steps, path):
+def plot_horizon(steps, path, *, title="NTU validation | All eligible sliding windows"):
     figure = Figure(figsize=(8, 4.6), layout="constrained")
     ax = figure.subplots()
     offsets = [s["offset"] for s in steps]
-    for key, label, color in zip(MODELS, ("Penn GRU", "Last pose", "Constant velocity"),
-                                 ("#93451e", "#075b68", "#474085")):
+    styles = (("ntu_gru", "NTU GRU", "#1765a1"), ("penn_gru", "Penn GRU", "#93451e"),
+              ("last_pose", "Last pose", "#075b68"), ("constant_velocity", "Constant velocity", "#474085"))
+    for key, label, color in styles:
+        if key not in steps[0]["mpjpe_normalized"]:
+            continue
         values = [s["mpjpe_normalized"][key] for s in steps]
         ax.plot(offsets, [v * 100 if v is not None else np.nan for v in values],
                 marker="o", markersize=4, label=label, color=color)
-    ax.set(title="NTU validation | All eligible sliding windows", xlabel="Frames ahead",
+    ax.set(title=title, xlabel="Frames ahead",
            ylabel="Mean joint error (% of visible body span)", xticks=offsets, ylim=(0, None))
     ax.legend(frameon=False)
     ax.grid(axis="y", alpha=0.2)
